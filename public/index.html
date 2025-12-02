@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculatrice client-serveur</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <h1>Calculatrice client → serveur</h1>
+    <p>Utilisez la calculatrice ci-dessous. Vous pouvez cliquer sur les boutons ou utiliser votre clavier. Le calcul est effectué côté serveur.</p>
+
+    <div class="calculator" role="application">
+      <div class="display">
+        <input id="display" type="text" inputmode="decimal" autocomplete="off" aria-label="Écran de la calculatrice" />
+      </div>
+      <div class="buttons" role="group" aria-label="Touches">
+        <button data-action="clear">C</button>
+        <button data-action="back">⌫</button>
+        <button data-value="(">(</button>
+        <button data-value=")">)</button>
+
+        <button data-value="7">7</button>
+        <button data-value="8">8</button>
+        <button data-value="9">9</button>
+        <button data-value="/">÷</button>
+
+        <button data-value="4">4</button>
+        <button data-value="5">5</button>
+        <button data-value="6">6</button>
+        <button data-value="*">×</button>
+
+        <button data-value="1">1</button>
+        <button data-value="2">2</button>
+        <button data-value="3">3</button>
+        <button data-value="-">−</button>
+
+        <button data-value="0">0</button>
+        <button data-value=".">.</button>
+        <button data-action="equals" class="equals">=</button>
+        <button data-value="+">+</button>
+      </div>
+
+      <div id="result" aria-live="polite" class="result"></div>
+
+      <section class="history">
+        <h3>Historique</h3>
+        <ul id="historyList"></ul>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
